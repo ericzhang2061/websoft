@@ -1,0 +1,5 @@
+#!/bin/bash
+
+[[ -f ./setup ]] && source ./setup
+pushd /root > /dev/null
+popd

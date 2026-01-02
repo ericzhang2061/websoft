@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+keyring
+keyrings.alt
+requests
+GitPython
+PyJWT
+click
+python-dotenv
+PyYAML
+docker
+tenacity
+aiodocker
